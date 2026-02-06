@@ -15,3 +15,8 @@ Ensure you have Python 3 installed. Clone this repository:
 ```bash
 git clone [https://github.com/slaflammeops/Bulk-File-Sanitizer.git](https://github.com/slaflammeops/Bulk-File-Sanitizer.git)
 cd Bulk-File-Sanitizer
+
+---
+
+## Acknowledgements
+This project was developed with the assistance of **Gemini**, an AI collaborator. It turns out that pairing human irritation with AI logic is a highly efficient way to clean up digital clutter. 🤖✨
